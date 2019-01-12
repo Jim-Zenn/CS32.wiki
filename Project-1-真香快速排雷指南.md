@@ -6,7 +6,7 @@ References:
 
 ## 前言
 
-没写过 CS31 Assignment 7 的同学：耐心读完 [Appendix](http://web.cs.ucla.edu/classes/winter19/cs32/Projects/1/cs31p7spec.html)，仔细玩一下提供的游戏程序，完整读完阅读游戏代码。不然不建议开始作业。
+没写过 CS31 Assignment 7 的同学：耐心**读完** [Appendix](http://web.cs.ucla.edu/classes/winter19/cs32/Projects/1/cs31p7spec.html)，仔细玩一下提供的游戏程序，完整**读完**阅读游戏代码。不然不建议开始作业。
 
 ## 第一部分：Organize the code
 
