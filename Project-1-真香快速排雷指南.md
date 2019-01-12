@@ -1,0 +1,33 @@
+[Specifications | 项目要求](http://web.cs.ucla.edu/classes/winter19/cs32/Projects/1/spec.html)
+
+References:
+[Nachenberg LEC1 Slides](https://drive.google.com/file/d/1-6wSaBL9mJYiymUN3X6SFMRx3oTaOJkM/view?usp=sharing)
+[Nachenberg LEC2 Slides](https://drive.google.com/file/d/1Zmnj7FQI8kzSGONOUtBFQyYRmftkRDak/view?usp=sharing)
+
+## 前言
+
+没写过 CS31 Assignment 7 的同学：耐心读完 [Appendix](http://web.cs.ucla.edu/classes/winter19/cs32/Projects/1/cs31p7spec.html)，仔细玩一下提供的游戏程序，完整读完阅读游戏代码。不然不建议开始作业。
+
+## Organize the code (Separate compilation)
+
+1. 理清什么时候需要 `include`，不要多做也不要少做。在很多时候是不需要 include 的；不必要的额外 include 会造成编译效率下降。
+2. 永远不会出现 `#include '*.cpp'`。如果你写了这一句，请再读一次 LEC2 slides P78。
+3. 每个头文件 (header file) **必须** 要有 "include guard" 来避免重复 include。如 
+```C++
+#ifndef ARENA_H
+#define ARENA_H
+// Some definition
+#endif /* ! ARENA_H */
+```
+关于 "include guard" 是什么，请看 LEC2 slides P81-86。
+5. 不应该存在两个头文件互相引用的情况。为什么以及怎么办，请看 LEC2 slides P94-99。
+6. main 函数所在的文件为 `main.cpp`，而非 `zombies.cpp`。
+7. 修改后必须可以在 VC++ 2017 / XCode (Apple Clang) 和 G31 上编译通过和运行。关于 G31，请参考 [g++ with Linux](http://web.cs.ucla.edu/classes/winter19/cs32/linux.html) ，在此不多赘述。到此，我建议先在两个编译器上跑过再继续。
+
+## Add a feature ( Game history recording)
+
+1. History 记录在 Arena 的每一格有多少 Zombie 死亡。
+   - 字符 `.` 对应 0
+   - 字符 `A`-`Y` 对应 1-25
+   - 字符 `Z` 对应 25+
+2. 按 `h` 键查看 History 不能影响游戏进程。
