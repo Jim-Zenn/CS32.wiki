@@ -8,7 +8,7 @@ References:
 
 没写过 CS31 Assignment 7 的同学：耐心读完 [Appendix](http://web.cs.ucla.edu/classes/winter19/cs32/Projects/1/cs31p7spec.html)，仔细玩一下提供的游戏程序，完整读完阅读游戏代码。不然不建议开始作业。
 
-## Organize the code (Separate compilation)
+## 第一部分：Organize the code
 
 1. 理清什么时候需要 `include`，不要多做也不要少做。在很多时候是不需要 include 的；不必要的额外 include 会造成编译效率下降。
 2. 永远不会出现 `#include '*.cpp'`。如果你写了这一句，请再读一次 LEC2 slides P78。
@@ -24,7 +24,7 @@ References:
 6. main 函数所在的文件为 `main.cpp`，而非 `zombies.cpp`。
 7. 修改后必须可以在 VC++ 2017 / XCode (Apple Clang) 和 G31 上编译通过和运行。关于 G31，请参考 [g++ with Linux](http://web.cs.ucla.edu/classes/winter19/cs32/linux.html) ，在此不多赘述。到此，我建议先在两个编译器上跑过再继续。
 
-## Add a feature ( Game history recording)
+## 第二部分：Add a feature
 
 1. History 记录在 Arena 的每一格有多少 Zombie 死亡。
    - 字符 `.` 对应 0
