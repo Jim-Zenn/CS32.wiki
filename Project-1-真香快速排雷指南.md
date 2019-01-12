@@ -1,8 +1,8 @@
 [Specifications | 项目要求](http://web.cs.ucla.edu/classes/winter19/cs32/Projects/1/spec.html)
 
 References:
-[Nachenberg LEC1 Slides](https://drive.google.com/file/d/1-6wSaBL9mJYiymUN3X6SFMRx3oTaOJkM/view?usp=sharing)
-[Nachenberg LEC2 Slides](https://drive.google.com/file/d/1Zmnj7FQI8kzSGONOUtBFQyYRmftkRDak/view?usp=sharing)
+- [Nachenberg LEC1 Slides](https://drive.google.com/file/d/1-6wSaBL9mJYiymUN3X6SFMRx3oTaOJkM/view?usp=sharing)
+- [Nachenberg LEC2 Slides](https://drive.google.com/file/d/1Zmnj7FQI8kzSGONOUtBFQyYRmftkRDak/view?usp=sharing)
 
 ## 前言
 
