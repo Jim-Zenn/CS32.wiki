@@ -38,3 +38,8 @@ References:
 7. 按 `h` 键查看 History 不能影响游戏进程（不影响 age，僵尸不移动）。要达到这个效果只需要增加一行代码（还记得 `continue` 吗？）。
 8. 别忘了 'Press enter to continue. '
 9. 程序要用 SEASnet server 的 `g32` build 通过。
+10. 我的所有 `*.h` 文件一共只使用了 3 个 `#include`；我觉得应该不需要更多。
+11. C++ 编译使用的标准至少为 c++11，否则会导致 `nullptr` 识别为错误。
+12. 跑一遍 spec 后面提到的所有测试，提供的测试覆盖率很高。
+
+最后祝大家一切顺利！
